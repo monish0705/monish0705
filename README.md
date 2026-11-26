@@ -69,7 +69,7 @@ A few projects I’m proud of, spanning live products, decision-support systems,
 <p><strong>Turn scattered infrastructure reports into trackable incidents.</strong></p>
 <p>An operations platform for evidence-aware road defect reports, duplicate suggestions, transparent risk prioritization, and human-reviewed resolution workflows.</p>
 <p><code>FastAPI</code> <code>React</code> <code>PostGIS</code> <code>Docker</code></p>
-<a href="https://github.com/monish0705/SMVIT-project">Explore repository →</a>
+<a href="https://smvit-project.vercel.app/">Try the live product →</a> &nbsp;·&nbsp; <a href="https://github.com/monish0705/SMVIT-project">View code →</a>
 </td>
 <td width="50%" valign="top">
 <h3>🔊 SonicBridge <sup>· SYSTEMS</sup></h3>
