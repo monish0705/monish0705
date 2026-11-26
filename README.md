@@ -53,7 +53,7 @@ A few projects I’m proud of, spanning live products, decision-support systems,
 <p><strong>Better selling decisions for farmers.</strong></p>
 <p>A bilingual decision-support and marketplace platform for cash-aware sell-or-hold planning, mandi comparisons, and transparent risk scenarios.</p>
 <p><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>Python</code></p>
-<a href="https://github.com/monish0705/samay_colossus">Explore repository →</a>
+<a href="https://samay-colossus.vercel.app/">Try the live product →</a> &nbsp;·&nbsp; <a href="https://github.com/monish0705/samay_colossus">View code →</a>
 </td>
 <td width="50%" valign="top">
 <h3>🏥 ClinicFlow <sup>· LIVE PRODUCT</sup></h3>
@@ -76,7 +76,7 @@ A few projects I’m proud of, spanning live products, decision-support systems,
 <p><strong>Send data through sound—with no network connection.</strong></p>
 <p>An acoustic communication system using BFSK, packet framing, CRC checks, error correction, acknowledgements, and adaptive channel control.</p>
 <p><code>Python</code> <code>DSP</code> <code>FastAPI</code> <code>React</code></p>
-<a href="https://github.com/monish0705/Sound_Bridge">Explore repository →</a>
+<a href="https://sonicbridge-acoustic-link.vercel.app/">Try the live product →</a> &nbsp;·&nbsp; <a href="https://github.com/monish0705/Sound_Bridge">View code →</a>
 </td>
 </tr>
 <tr>
